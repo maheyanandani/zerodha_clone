@@ -1,0 +1,94 @@
+.about-head{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+    padding-top: 50px;
+    padding-bottom: 100px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.content-div{
+    padding-top: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.content-div div{
+    padding: 20px;
+}
+.content{
+    font-size: large;
+    line-height: 40px;
+}
+h2{
+    text-align: center;
+}
+.people-img{
+    border-radius: 50%;
+    height: 240px;
+    width: 240px;
+}
+.people-img-founder{
+    border-radius: 50%;
+    height: 300px;
+    width: 30s0px;    
+}
+
+.people-row{
+    display: flex;
+    flex-direction: row;
+    column-gap: 75px;
+    margin-bottom: 150px;
+}
+.people-div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.about-founder{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 30px;
+}
+.founder-profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.founder-profile p{
+    font-size: 20px;
+    font-weight: 400;
+}
+.founder-profile a{
+    color: rgb(162, 161, 161);
+}
+.people-row-one{
+    display: flex;
+    flex-direction: row;
+    column-gap: 150px;
+    padding-bottom: 100px;
+}
+.people-row-two{
+    display: flex;
+    flex-direction: row;
+    column-gap: 150px;
+    padding-bottom: 100px;
+}
+.about-people{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.about-people p{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.about-people a{
+    font-size: 17px;
+    font-weight: 400;
+    color: rgb(162, 161, 161);
+}

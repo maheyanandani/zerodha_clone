@@ -1,0 +1,172 @@
+*{
+    font-family: "iner",serif;
+
+}
+#main-head{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 65px;
+}
+.landingImage{
+    max-height: 45vh;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 50px;
+}
+#sec-head{
+    font-size: 22px;
+    text-align: center;
+    margin-top: -15px;
+    font-weight: 500;
+}
+.heroSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "inter",serif;
+}
+.signup-btn{
+    background-color:#387ed1;
+    color: white;
+    width: 200px;
+    height: 45px;
+    text-align: center;
+    line-height: 45px;
+    font-size: 22px;
+    margin-top: 1.5rem;
+    border-radius: 1px;
+}
+.statsSection{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 120px;
+}
+.ecosystemImg{
+    height: 650px;
+    width: 650px;
+    padding-top: 25px;
+}
+#firstHeading{
+    font-size: 28px;
+    font-weight: 300;
+}
+.stats-head{
+    font-size: 23px;
+    font-weight: 300;
+}
+.stats-content{
+    font-weight: 100;
+    font-size: 18px;
+    color: rgb(112, 112, 112);
+    line-height: 2rem;
+}
+.photoSection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.photosec-btn{
+    font-size: 18px;
+    color: rgb(44, 132, 239);
+}
+.photosec-div{
+    padding-top: 30px;
+}
+.presslogos{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 40px;
+}
+.pricingSection{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 40px;
+}
+.pricingImg{
+    height: 100px;
+    width: 125px;
+    padding-top: 80px;
+}
+.prices{
+    display: flex;
+    flex-direction: row;
+}
+.pricing-head{
+    font-size: xx-large;
+}
+.pricing-content{
+    font-size: 17px;
+    color: rgb(121, 121, 121);
+    line-height: 2rem;
+}
+.pricing{
+    margin-right: 25px;
+}
+.price-styling{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+small{
+    padding-top: 95px;
+    margin-left: -15px;
+    font-weight: 100;
+}
+.education-sec{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    margin-top: 150px;
+}
+.education-heading{
+    font-size: x-large;
+}
+.education-content{
+    font-size: large;
+    line-height: 2rem;
+}
+.openAcc-div{
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.openAcc-head{
+    font-size: 28px;
+    padding-top: 25px;
+    font-weight:500;
+}
+.openAcc-cont{
+    font-size: large;
+    color: rgb(147, 147, 147);
+    padding-bottom: 20px;
+}
+.account-btn{
+    background-color:#387ed1;
+    color: white;
+    width: 200px;
+    height: 45px;
+    text-align: center;
+    line-height: 45px;
+    font-size: 23px;
+    margin-top: 1.5rem;
+    padding-left: 23px;
+    padding-right: 23px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 3%;
+}

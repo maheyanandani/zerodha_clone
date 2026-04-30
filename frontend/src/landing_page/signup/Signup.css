@@ -1,0 +1,130 @@
+.signup-sec{
+    text-align: center;
+    padding-top: 50px;
+    line-height: 40px;
+}
+.hero-head{
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 10px;
+    word-spacing: 5px;
+}
+.hero-cont{
+    color: rgb(148, 148, 148);
+    font-size: x-large;
+
+    font-weight: 400;
+}
+.account-photo{
+    height: 376px;
+    width: 528px;
+}
+.accountopen-photo{
+    margin-left: 175px;
+}
+.accountopen-sec{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 85px;
+}
+.form-head{
+    font-size: xx-large;
+    font-weight: 400;
+}
+.form-content{
+    font-size: large;
+    color: rgb(161, 161, 161);
+    line-height: 0px;
+    margin-top: -10px;
+}
+.indian-flag{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    width: 90px;
+    height: 60px;
+    color: black;
+    font-size: larger;
+    font-weight: 400;
+}
+.form{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+.openAcc-inp{
+    height: 17px;
+    width: 275px;
+    font-size: x-large;
+    font-weight: 300;
+    padding: 20px;
+}
+.accountopen-form{
+    margin-right: 125px;
+}
+.accountopen-btn{
+    background-color:#387ed1;
+    color: white;
+    width: 200px;
+    height: 45px;
+    text-align: center;
+    line-height: 45px;
+    font-size: 23px;
+    margin-top: 1.5rem;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 3%;
+}
+.accountopen-policy{
+    font-size: small;
+}
+.investment-div{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    place-items: center;
+    padding: 0px 250px;   
+}
+.investment-head{
+    text-align: center;
+    font-size: x-large;
+    font-weight: 500;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.options-div{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.investment-img{
+    height: 94.6px;
+    width: 112px;
+}
+.investments-options{
+    font-size: x-large;
+    font-weight: 500;
+}
+.accountinvst-btn{
+    vertical-align: middle;
+    text-align: center;
+    background-color:#387ed1;
+    color: white;
+    width: 200px;
+    height: 40px;
+    line-height: 45px;
+    font-size: 23px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    border-radius: 3%;
+    margin-left: 42%;
+}

@@ -1,0 +1,43 @@
+.charge-head{
+    font-size: 30px;
+    text-align: center;
+    font-weight: 400;
+    line-height: 40px;
+    padding-top: 50px;
+}
+.sub-head{
+    font-size: 20px;
+    font-weight: 100;
+    text-align: center;
+    color: rgb(166, 166, 166);
+    line-height: 30px;
+}
+.price-div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-top: 170px;
+    gap: 100px;
+}
+.prices-pricing{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}    
+.pricing-img{
+    width: 250px;
+    height: 185px;
+}
+.prices-head{
+    font-size: 30px;
+    text-align: center;
+    font-weight: 400;
+}
+.prices-cont{
+    font-size: 15px;
+    font-weight: 100;
+    color: rgb(166, 166, 166);
+    min-height: 200px;
+}
